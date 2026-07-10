@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    camera:
+      i_pipeline_type: "RGBD"
+      i_nn_type: "spatial"          # Activa el cálculo de coordenadas XYZ (3D)
+
+    stereo:
+      i_align_depth: true          
+      i_extended_disp: true        
+      i_lr_check: true             
+      i_subpixel: true             
+      i_stereo_conf_threshold: 220 
+
+    nn:
+      i_enable_nn: true
+      # Sintaxis estricta del driver v3 para cargar el detector de objetos por defecto
+      i_nn_config_path: "depthai_ros_driver/mobilenet"

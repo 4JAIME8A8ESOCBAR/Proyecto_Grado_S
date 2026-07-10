@@ -1,0 +1,17 @@
+digraph G {
+"base_footprint" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 23.521\nBuffer length: 4.889\nMost recent transform: 1780099063.560918\nOldest transform: 1780099058.67167\n"];
+"base_link" -> "camera_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"camera_link" -> "camera_optical_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "imu_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "laser_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "Left_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.203\nBuffer length: 4.999\nMost recent transform: 1780099063.636485\nOldest transform: 1780099058.637864\n"];
+"base_link" -> "Left_Scatter_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.203\nBuffer length: 4.999\nMost recent transform: 1780099063.636485\nOldest transform: 1780099058.637864\n"];
+"base_link" -> "Right_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.203\nBuffer length: 4.999\nMost recent transform: 1780099063.636485\nOldest transform: 1780099058.637864\n"];
+"base_link" -> "Right_Scatter_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.203\nBuffer length: 4.999\nMost recent transform: 1780099063.636485\nOldest transform: 1780099058.637864\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 7.916\nBuffer length: 3.537\nMost recent transform: 1780099063.57781\nOldest transform: 1780099060.040696\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1780099063.657589"[ shape=plaintext ] ;
+}->"map";
+}

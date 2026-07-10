@@ -1,0 +1,2 @@
+[console_scripts]
+detector_rescate = detect_people.detector_rescate:main

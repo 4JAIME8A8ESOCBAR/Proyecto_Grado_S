@@ -1,0 +1,1 @@
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description/ament_cmake_core/scanbot_descriptionConfig-version.cmake

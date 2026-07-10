@@ -1,0 +1,6 @@
+source;share/detect_people/hook/pythonpath.ps1
+source;share/detect_people/hook/pythonpath.dsv
+source;share/detect_people/hook/pythonpath.sh
+source;share/detect_people/hook/ament_prefix_path.ps1
+source;share/detect_people/hook/ament_prefix_path.dsv
+source;share/detect_people/hook/ament_prefix_path.sh

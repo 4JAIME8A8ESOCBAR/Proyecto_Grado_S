@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: detect-people
+Version: 0.0.0
+Summary: Paquete de visión y tracking para robot de rescate en incendios
+Maintainer: Andrés
+Maintainer-email: andres@todo.com
+License: Apache License 2.0

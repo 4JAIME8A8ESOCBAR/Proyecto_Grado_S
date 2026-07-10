@@ -1,0 +1,16 @@
+digraph G {
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 8.779\nBuffer length: 5.012\nMost recent transform: 9964.733987\nOldest transform: 9959.721925\n"];
+"base_link" -> "Left_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.285\nBuffer length: 3.5\nMost recent transform: 1780019891.988076\nOldest transform: 1780019888.487967\n"];
+"base_footprint" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "Left_Scatter_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.285\nBuffer length: 3.5\nMost recent transform: 1780019891.988076\nOldest transform: 1780019888.487967\n"];
+"base_link" -> "Right_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.285\nBuffer length: 3.5\nMost recent transform: 1780019891.988076\nOldest transform: 1780019888.487967\n"];
+"base_link" -> "Right_Scatter_Gear_link"[label=" Broadcaster: default_authority\nAverage rate: 10.285\nBuffer length: 3.5\nMost recent transform: 1780019891.988076\nOldest transform: 1780019888.487967\n"];
+"base_link" -> "camera_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"camera_link" -> "camera_optical_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "imu_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "laser_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1780019892.0922475"[ shape=plaintext ] ;
+}->"odom";
+}
