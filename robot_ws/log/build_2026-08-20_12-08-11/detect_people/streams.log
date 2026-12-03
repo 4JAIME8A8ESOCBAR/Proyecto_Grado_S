@@ -1,0 +1,28 @@
+[1.698s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build --no-deps symlink_data
+[2.478s] running develop
+[2.823s] running egg_info
+[2.823s] creating detect_people.egg-info
+[2.853s] writing detect_people.egg-info/PKG-INFO
+[2.854s] writing dependency_links to detect_people.egg-info/dependency_links.txt
+[2.854s] writing entry points to detect_people.egg-info/entry_points.txt
+[2.854s] writing requirements to detect_people.egg-info/requires.txt
+[2.854s] writing top-level names to detect_people.egg-info/top_level.txt
+[2.854s] writing manifest file 'detect_people.egg-info/SOURCES.txt'
+[2.938s] reading manifest file 'detect_people.egg-info/SOURCES.txt'
+[2.939s] writing manifest file 'detect_people.egg-info/SOURCES.txt'
+[3.000s] running build_ext
+[3.001s] Creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect-people.egg-link (link to .)
+[3.001s] Installing detector_rescate script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/detect_people
+[3.002s] 
+[3.002s] Installed /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people
+[3.002s] running symlink_data
+[3.002s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index
+[3.002s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index
+[3.002s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+[3.002s] symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/resource/detect_people -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+[3.003s] symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people
+[3.003s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+[3.003s] symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/launch/rescate_vision.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+[3.003s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+[3.003s] symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+[3.103s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build --no-deps symlink_data

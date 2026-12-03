@@ -1,0 +1,5 @@
+[  2%] Built target explore_lite_msgs__rs
+[  2%] Built target ament_cmake_python_symlink_explore_lite_msgs
+[  5%] Built target explore_lite_msgs__rosidl_generator_type_description
+[  8%] Built target explore_lite_msgs__cpp
+[ 22%] Built target explore_lite_msgs__rosidl_generator_c

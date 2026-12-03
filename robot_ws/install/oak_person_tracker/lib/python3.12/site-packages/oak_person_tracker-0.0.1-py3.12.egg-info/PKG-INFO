@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: oak-person-tracker
+Version: 0.0.1
+Summary: TODO: Detección de personas 3D con cámara OAK-D en ROS 2
+Maintainer: raspandres
+Maintainer-email: jaime.escobar.c@ucb.edu.bo
+License: TODO: Apache-2.0 License declaration
+Provides-Extra: test

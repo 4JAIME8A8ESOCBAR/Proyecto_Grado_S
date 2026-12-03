@@ -1,0 +1,15 @@
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/ament_index/resource_index/package_run_dependencies/frontier_explorer
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/ament_index/resource_index/parent_prefix_path/frontier_explorer
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/environment/ament_prefix_path.sh
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/environment/ament_prefix_path.dsv
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/environment/path.sh
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/environment/path.dsv
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/local_setup.bash
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/local_setup.sh
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/local_setup.zsh
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/local_setup.dsv
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.dsv
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/ament_index/resource_index/packages/frontier_explorer
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/cmake/frontier_explorerConfig.cmake
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/cmake/frontier_explorerConfig-version.cmake
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.xml

@@ -1,0 +1,44 @@
+[3.797s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build
+[4.723s] running develop
+[5.322s] Removing /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect-people.egg-link (link to .)
+[5.563s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build
+[5.565s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/detect_people build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log --single-version-externally-managed install_data --force
+[6.544s] running egg_info
+[6.617s] writing ../../build/detect_people/detect_people.egg-info/PKG-INFO
+[6.618s] writing dependency_links to ../../build/detect_people/detect_people.egg-info/dependency_links.txt
+[6.618s] writing entry points to ../../build/detect_people/detect_people.egg-info/entry_points.txt
+[6.620s] writing requirements to ../../build/detect_people/detect_people.egg-info/requires.txt
+[6.621s] writing top-level names to ../../build/detect_people/detect_people.egg-info/top_level.txt
+[6.714s] reading manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+[6.746s] writing manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+[6.751s] running build
+[6.752s] running build_py
+[6.752s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build
+[6.752s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib
+[6.753s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+[6.753s] copying detect_people/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+[6.756s] copying detect_people/capturador_dataset.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+[6.759s] copying detect_people/filtro_humo.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+[6.761s] copying detect_people/detector_rescate.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+[6.763s] running install
+[6.789s] running install_lib
+[6.889s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+[6.890s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+[6.890s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/capturador_dataset.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+[6.890s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/filtro_humo.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+[6.890s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/detector_rescate.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+[6.891s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__init__.py to __init__.cpython-312.pyc
+[6.892s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/capturador_dataset.py to capturador_dataset.cpython-312.pyc
+[6.894s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/filtro_humo.py to filtro_humo.cpython-312.pyc
+[6.899s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/detector_rescate.py to detector_rescate.cpython-312.pyc
+[6.900s] running install_data
+[6.900s] copying resource/detect_people -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+[6.904s] copying package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people
+[6.904s] copying launch/rescate_vision.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+[6.910s] copying config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+[6.912s] running install_egg_info
+[6.971s] Copying ../../build/detect_people/detect_people.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people-0.0.0-py3.12.egg-info
+[6.978s] running install_scripts
+[7.277s] Installing detector_rescate script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/detect_people
+[7.282s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log'
+[7.450s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/detect_people build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log --single-version-externally-managed install_data --force

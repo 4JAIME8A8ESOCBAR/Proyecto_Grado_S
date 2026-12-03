@@ -1,0 +1,87 @@
+[0.008s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge -DCMAKE_INSTALL_PREFIX=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge
+[0.070s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.739s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.768s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.866s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.906s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.930s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.958s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.085s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.088s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.220s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.335s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.481s] -- Found image_geometry: 4.1.0 (/opt/ros/jazzy/share/image_geometry/cmake)
+[1.831s] -- Found map_msgs: 2.4.1 (/opt/ros/jazzy/share/map_msgs/cmake)
+[2.275s] -- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[2.291s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.302s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.844s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.168s] -- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[3.177s] Checking MD5 sum of /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/map00.pgm
+[3.251s] /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/map00.pgm: OK
+[3.261s] Checking MD5 sum of /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/map05.pgm
+[3.342s] /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/map05.pgm: OK
+[3.357s] Checking MD5 sum of /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/2011-08-09-12-22-52.pgm
+[3.605s] /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/2011-08-09-12-22-52.pgm: OK
+[3.619s] Checking MD5 sum of /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/2012-01-28-11-12-01.pgm
+[3.856s] /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge/2012-01-28-11-12-01.pgm: OK
+[3.858s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[3.947s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.966s] -- Configured cppcheck include dirs: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge/include;$<BUILD_INTERFACE:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge/include>
+[3.967s] -- Configured cppcheck exclude dirs and/or files: 
+[3.971s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.974s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.982s] -- Added test 'lint_cmake' to check CMake code style
+[3.993s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.009s] -- Added test 'uncrustify' to check C / C++ code style
+[4.009s] -- Configured uncrustify additional arguments: 
+[4.010s] -- Added test 'xmllint' to check XML markup files
+[4.051s] -- Configuring done (4.0s)
+[4.674s] -- Generating done (0.5s)
+[4.724s] -- Build files have been written to: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge
+[4.770s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge -DCMAKE_INSTALL_PREFIX=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge
+[4.773s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge -- -j4 -l4
+[4.973s] [ 16%] Built target gtest_main
+[4.986s] [ 33%] Built target gtest
+[5.014s] [ 66%] Built target combine_grids
+[5.165s] [ 83%] Built target test_merging_pipeline
+[5.305s] [100%] Built target map_merge
+[5.367s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge -- -j4 -l4
+[5.372s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge
+[5.411s] -- Install configuration: ""
+[5.415s] -- Execute custom install script
+[5.419s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/include/map_merge//map_merge.h
+[5.421s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/include/map_merge//ros1_names.hpp
+[5.425s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/from_map_server.launch.py
+[5.426s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/map_merge.launch.py
+[5.426s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/map_merge.rviz
+[5.428s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/bringup_launch.py
+[5.432s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml
+[5.432s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml
+[5.433s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/multi_tb3_simulation_launch.py
+[5.434s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/slam_toolbox.py
+[5.437s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/tb3_simulation_launch.py
+[5.439s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/worlds/world_only.model
+[5.440s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/config/params.yaml
+[5.444s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/multirobot_map_merge/map_merge
+[5.445s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/library_path.sh
+[5.449s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/library_path.dsv
+[5.449s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/ament_index/resource_index/package_run_dependencies/multirobot_map_merge
+[5.450s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/ament_index/resource_index/parent_prefix_path/multirobot_map_merge
+[5.453s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/ament_prefix_path.sh
+[5.453s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/ament_prefix_path.dsv
+[5.454s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/path.sh
+[5.456s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/path.dsv
+[5.456s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.bash
+[5.457s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.sh
+[5.458s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.zsh
+[5.458s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.dsv
+[5.459s] -- Symlinking: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv
+[5.485s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/ament_index/resource_index/packages/multirobot_map_merge
+[5.486s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.487s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/ament_cmake_export_libraries-extras.cmake
+[5.488s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/multirobot_map_mergeConfig.cmake
+[5.489s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/multirobot_map_mergeConfig-version.cmake
+[5.489s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.xml
+[5.490s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/libcombine_grids.a
+[5.502s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge

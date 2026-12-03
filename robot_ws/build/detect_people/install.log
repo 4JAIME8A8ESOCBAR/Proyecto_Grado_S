@@ -1,3 +1,11 @@
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__init__.py
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/capturador_dataset.py
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/filtro_humo.py
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/detector_rescate.py
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__pycache__/__init__.cpython-312.pyc
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__pycache__/capturador_dataset.cpython-312.pyc
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__pycache__/filtro_humo.cpython-312.pyc
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__pycache__/detector_rescate.cpython-312.pyc
 /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages/detect_people
 /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.xml
 /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch/rescate_vision.launch.py

@@ -1,0 +1,128 @@
+[0.070s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs -- -j4 -l4
+[0.721s] [  2%] Built target explore_lite_msgs__rosidl_generator_type_description
+[0.722s] [  5%] Built target explore_lite_msgs__rs
+[0.723s] [  5%] Built target ament_cmake_python_symlink_explore_lite_msgs
+[0.723s] [ 20%] Built target explore_lite_msgs__rosidl_generator_c
+[0.724s] [ 22%] Built target explore_lite_msgs__cpp
+[0.725s] [ 31%] Built target explore_lite_msgs__rosidl_typesupport_introspection_c
+[0.726s] [ 40%] Built target explore_lite_msgs__rosidl_typesupport_c
+[0.726s] [ 48%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_c
+[0.727s] [ 57%] Built target explore_lite_msgs__rosidl_typesupport_introspection_cpp
+[0.727s] [ 65%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_cpp
+[0.727s] [ 74%] Built target explore_lite_msgs__rosidl_typesupport_cpp
+[0.728s] [ 74%] Built target explore_lite_msgs
+[0.737s] [ 77%] Built target explore_lite_msgs__py
+[0.805s] [ 82%] Built target explore_lite_msgs__rosidl_generator_py
+[0.951s] [ 88%] Built target explore_lite_msgs_s__rosidl_typesupport_c
+[0.952s] [ 94%] Built target explore_lite_msgs_s__rosidl_typesupport_introspection_c
+[0.957s] [100%] Built target explore_lite_msgs_s__rosidl_typesupport_fastrtps_c
+[1.016s] running egg_info
+[1.128s] writing explore_lite_msgs.egg-info/PKG-INFO
+[1.128s] writing dependency_links to explore_lite_msgs.egg-info/dependency_links.txt
+[1.129s] writing top-level names to explore_lite_msgs.egg-info/top_level.txt
+[1.272s] reading manifest file 'explore_lite_msgs.egg-info/SOURCES.txt'
+[1.272s] writing manifest file 'explore_lite_msgs.egg-info/SOURCES.txt'
+[1.402s] [100%] Built target ament_cmake_python_build_explore_lite_msgs_egg
+[1.793s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs -- -j4 -l4
+[1.795s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs
+[1.816s] -- Install configuration: ""
+[1.817s] -- Execute custom install script
+[1.820s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/ament_index/resource_index/rosidl_interfaces/explore_lite_msgs
+[1.821s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/msg/ExploreStatus.json
+[1.830s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__functions.h
+[1.832s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.h
+[1.834s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.h
+[1.841s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.h
+[1.841s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.843s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/library_path.sh
+[1.846s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/library_path.dsv
+[1.859s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_fastrtps_c.h
+[1.866s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.868s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_introspection_c.h
+[1.869s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.870s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__builder.hpp
+[1.871s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.hpp
+[1.873s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__traits.hpp
+[1.875s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.hpp
+[1.877s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.hpp
+[1.878s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.879s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_fastrtps_cpp.hpp
+[1.879s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.879s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__rosidl_typesupport_introspection_cpp.hpp
+[1.880s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/pythonpath.sh
+[1.880s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/pythonpath.dsv
+[1.880s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs-1.0.0-py3.12.egg-info/PKG-INFO
+[1.883s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs-1.0.0-py3.12.egg-info/SOURCES.txt
+[1.883s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs-1.0.0-py3.12.egg-info/dependency_links.txt
+[1.884s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs-1.0.0-py3.12.egg-info/top_level.txt
+[1.884s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/__init__.py
+[1.884s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_c.c
+[1.886s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.886s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/_explore_lite_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.886s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_c.so
+[1.886s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.889s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_introspection_c.so
+[1.889s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/msg/__init__.py
+[1.889s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/msg/_explore_status.py
+[1.892s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/msg/_explore_status_s.c
+[1.892s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.893s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_introspection_c.so
+[1.893s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/explore_lite_msgs_s__rosidl_typesupport_c.so
+[1.893s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/ament_index/resource_index/rust_packages/explore_lite_msgs
+[1.893s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/rust/Cargo.toml
+[1.896s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/rust/build.rs
+[1.897s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/rust/src/lib.rs
+[1.897s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/rust/src/msg.rs
+[1.897s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/rust/src/msg/rmw.rs
+[1.902s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/msg/ExploreStatus.idl
+[1.903s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/msg/ExploreStatus.msg
+[1.904s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/ament_index/resource_index/package_run_dependencies/explore_lite_msgs
+[1.905s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/ament_index/resource_index/parent_prefix_path/explore_lite_msgs
+[1.907s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/ament_prefix_path.sh
+[1.909s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/ament_prefix_path.dsv
+[1.910s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/path.sh
+[1.913s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/environment/path.dsv
+[1.916s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.bash
+[1.918s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.sh
+[1.920s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.zsh
+[1.920s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/local_setup.dsv
+[1.920s] -- Symlinking: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.dsv
+[1.934s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/ament_index/resource_index/packages/explore_lite_msgs
+[1.936s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake-extras.cmake
+[1.937s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.938s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.939s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.940s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.943s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.943s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.944s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgsConfig.cmake
+[1.944s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgsConfig-version.cmake
+[1.945s] -- Up-to-date symlink: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.xml
+[1.945s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_c.so
+[1.947s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_c.so
+[1.947s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_c.so
+[1.949s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_c.so
+[1.950s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.951s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_introspection_cpp.so
+[1.951s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_typesupport_cpp.so
+[2.016s] Listing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs'...
+[2.019s] Listing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages/explore_lite_msgs/msg'...
+[2.041s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/libexplore_lite_msgs__rosidl_generator_py.so
+[2.043s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cExport.cmake
+[2.046s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.046s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[2.046s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.050s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.051s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.053s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cExport.cmake
+[2.056s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.057s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_cppExport.cmake
+[2.060s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.062s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.063s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.064s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.067s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cppExport.cmake
+[2.068s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/explore_lite_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.069s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_pyExport.cmake
+[2.069s] -- Up-to-date: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/cmake/export_explore_lite_msgs__rosidl_generator_pyExport-noconfig.cmake
+[2.069s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs

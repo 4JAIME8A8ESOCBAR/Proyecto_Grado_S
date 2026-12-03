@@ -1,0 +1,17 @@
+[1.375s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build --no-deps symlink_data
+[1.860s] running develop
+[2.167s] running egg_info
+[2.197s] writing oak_person_tracker.egg-info/PKG-INFO
+[2.198s] writing dependency_links to oak_person_tracker.egg-info/dependency_links.txt
+[2.199s] writing entry points to oak_person_tracker.egg-info/entry_points.txt
+[2.201s] writing requirements to oak_person_tracker.egg-info/requires.txt
+[2.203s] writing top-level names to oak_person_tracker.egg-info/top_level.txt
+[2.266s] reading manifest file 'oak_person_tracker.egg-info/SOURCES.txt'
+[2.267s] writing manifest file 'oak_person_tracker.egg-info/SOURCES.txt'
+[2.299s] running build_ext
+[2.299s] Creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages/oak-person-tracker.egg-link (link to .)
+[2.300s] Installing person_detector script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/oak_person_tracker
+[2.300s] 
+[2.301s] Installed /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker
+[2.301s] running symlink_data
+[2.387s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build --no-deps symlink_data

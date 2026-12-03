@@ -1,0 +1,26 @@
+[0.072s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs -- -j4 -l4
+[0.760s] [  2%] Built target explore_lite_msgs__rs
+[0.762s] [  5%] Built target explore_lite_msgs__rosidl_generator_type_description
+[0.762s] [ 20%] Built target explore_lite_msgs__rosidl_generator_c
+[0.765s] [ 20%] Built target ament_cmake_python_symlink_explore_lite_msgs
+[0.765s] [ 22%] Built target explore_lite_msgs__cpp
+[0.766s] [ 31%] Built target explore_lite_msgs__rosidl_typesupport_c
+[0.769s] [ 40%] Built target explore_lite_msgs__rosidl_typesupport_introspection_c
+[0.769s] [ 48%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_c
+[0.770s] [ 57%] Built target explore_lite_msgs__rosidl_typesupport_cpp
+[0.772s] [ 65%] Built target explore_lite_msgs__rosidl_typesupport_introspection_cpp
+[0.773s] [ 74%] Built target explore_lite_msgs__rosidl_typesupport_fastrtps_cpp
+[0.775s] [ 74%] Built target explore_lite_msgs
+[0.777s] [ 77%] Built target explore_lite_msgs__py
+[0.777s] [ 82%] Built target explore_lite_msgs__rosidl_generator_py
+[0.788s] [ 88%] Built target explore_lite_msgs_s__rosidl_typesupport_fastrtps_c
+[0.790s] [ 94%] Built target explore_lite_msgs_s__rosidl_typesupport_c
+[0.806s] [100%] Built target explore_lite_msgs_s__rosidl_typesupport_introspection_c
+[0.975s] running egg_info
+[1.048s] writing explore_lite_msgs.egg-info/PKG-INFO
+[1.050s] writing dependency_links to explore_lite_msgs.egg-info/dependency_links.txt
+[1.051s] writing top-level names to explore_lite_msgs.egg-info/top_level.txt
+[1.201s] interrupted
+[1.305s] gmake[2]: *** [CMakeFiles/ament_cmake_python_build_explore_lite_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_explore_lite_msgs_egg] Interrupt
+[1.306s] gmake[1]: *** [CMakeFiles/Makefile2:497: CMakeFiles/ament_cmake_python_build_explore_lite_msgs_egg.dir/all] Interrupt
+[1.309s] gmake: *** [Makefile:146: all] Interrupt

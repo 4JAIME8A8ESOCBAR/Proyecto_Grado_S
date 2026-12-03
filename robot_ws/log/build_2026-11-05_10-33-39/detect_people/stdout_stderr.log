@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/detect_people/detect_people.egg-info/PKG-INFO
+writing dependency_links to ../../build/detect_people/detect_people.egg-info/dependency_links.txt
+writing entry points to ../../build/detect_people/detect_people.egg-info/entry_points.txt
+writing requirements to ../../build/detect_people/detect_people.egg-info/requires.txt
+writing top-level names to ../../build/detect_people/detect_people.egg-info/top_level.txt
+reading manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+writing manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/detect_people/detect_people.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people-0.0.0-py3.12.egg-info
+running install_scripts
+Installing detector_rescate script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/detect_people
+writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log'

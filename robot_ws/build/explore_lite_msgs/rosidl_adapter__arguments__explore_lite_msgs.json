@@ -1,0 +1,6 @@
+{
+  "package_name": "explore_lite_msgs",
+  "non_idl_tuples": [
+    "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore_lite_msgs:msg/ExploreStatus.msg"
+  ]
+}

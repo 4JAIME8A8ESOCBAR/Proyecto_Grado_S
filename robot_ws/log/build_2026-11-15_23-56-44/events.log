@@ -1,0 +1,86 @@
+[0.000000] (-) TimerEvent: {}
+[0.000388] (-) JobUnselected: {'identifier': 'detect_people'}
+[0.000684] (-) JobUnselected: {'identifier': 'explore_lite'}
+[0.000707] (-) JobUnselected: {'identifier': 'explore_lite_msgs'}
+[0.000726] (-) JobUnselected: {'identifier': 'frontier_explorer'}
+[0.000743] (-) JobUnselected: {'identifier': 'multirobot_map_merge'}
+[0.000759] (-) JobUnselected: {'identifier': 'oak_person_tracker'}
+[0.000775] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000791] (-) JobUnselected: {'identifier': 'scanbot_description'}
+[0.000806] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.000821] (-) JobUnselected: {'identifier': 'view_robot_pkg'}
+[0.000841] (oak_d_detect) JobQueued: {'identifier': 'oak_d_detect', 'dependencies': OrderedDict()}
+[0.000864] (oak_d_detect) JobStarted: {'identifier': 'oak_d_detect'}
+[0.099646] (-) TimerEvent: {}
+[0.200007] (-) TimerEvent: {}
+[0.300395] (-) TimerEvent: {}
+[0.400709] (-) TimerEvent: {}
+[0.501158] (-) TimerEvent: {}
+[0.601487] (-) TimerEvent: {}
+[0.701841] (-) TimerEvent: {}
+[0.802277] (-) TimerEvent: {}
+[0.902625] (-) TimerEvent: {}
+[1.002914] (-) TimerEvent: {}
+[1.103286] (-) TimerEvent: {}
+[1.203564] (-) TimerEvent: {}
+[1.303923] (-) TimerEvent: {}
+[1.404206] (-) TimerEvent: {}
+[1.504559] (-) TimerEvent: {}
+[1.605011] (-) TimerEvent: {}
+[1.610946] (oak_d_detect) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/oak_d_detect', 'build', '--build-base', '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build', 'install', '--record', '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_d_detect', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'raspandres', 'SSH_CLIENT': '192.168.1.14 41618 22', 'LC_TIME': 'es_BO.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/raspandres', 'OLDPWD': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'es_BO.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/install:/home/raspandres/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'raspandres', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '4', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', 'PATH': '/home/raspandres/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'es_BO.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'es_BO.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/install/oak_d_detect:/home/raspandres/robot_ws/install/turtlebot3:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_bringup:/home/raspandres/robot_ws/install/turtlebot3_node:/home/raspandres/robot_ws/install/turtlebot3_navigation2:/home/raspandres/robot_ws/install/turtlebot3_example:/home/raspandres/robot_ws/install/turtlebot3_description:/home/raspandres/robot_ws/install/turtlebot3_cartographer:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'es_BO.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LC_MEASUREMENT': 'es_BO.UTF-8', 'GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LC_IDENTIFICATION': 'es_BO.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.14 41618 192.168.1.21 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/home/raspandres/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/install/oak_d_detect/lib/python3.12/site-packages:/home/raspandres/robot_ws/build/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/raspandres/robot_ws/build/turtlebot3_example:/home/raspandres/robot_ws/install/turtlebot3_example/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'es_BO.UTF-8', 'LC_PAPER': 'es_BO.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/raspandres/robot_ws/install/turtlebot3:/home/raspandres/robot_ws/install/turtlebot3_bringup:/home/raspandres/robot_ws/install/turtlebot3_node:/home/raspandres/robot_ws/install/turtlebot3_navigation2:/home/raspandres/robot_ws/install/turtlebot3_description:/home/raspandres/robot_ws/install/turtlebot3_cartographer:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.705068] (-) TimerEvent: {}
+[1.805371] (-) TimerEvent: {}
+[1.905698] (-) TimerEvent: {}
+[2.005960] (-) TimerEvent: {}
+[2.106308] (-) TimerEvent: {}
+[2.116036] (oak_d_detect) StdoutLine: {'line': b'running egg_info\n'}
+[2.116526] (oak_d_detect) StdoutLine: {'line': b'creating ../../build/oak_d_detect/oak_d_detect.egg-info\n'}
+[2.153141] (oak_d_detect) StdoutLine: {'line': b'writing ../../build/oak_d_detect/oak_d_detect.egg-info/PKG-INFO\n'}
+[2.153846] (oak_d_detect) StdoutLine: {'line': b'writing dependency_links to ../../build/oak_d_detect/oak_d_detect.egg-info/dependency_links.txt\n'}
+[2.154301] (oak_d_detect) StdoutLine: {'line': b'writing entry points to ../../build/oak_d_detect/oak_d_detect.egg-info/entry_points.txt\n'}
+[2.154618] (oak_d_detect) StdoutLine: {'line': b'writing requirements to ../../build/oak_d_detect/oak_d_detect.egg-info/requires.txt\n'}
+[2.154846] (oak_d_detect) StdoutLine: {'line': b'writing top-level names to ../../build/oak_d_detect/oak_d_detect.egg-info/top_level.txt\n'}
+[2.155214] (oak_d_detect) StdoutLine: {'line': b"writing manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'\n"}
+[2.206427] (-) TimerEvent: {}
+[2.263455] (oak_d_detect) StdoutLine: {'line': b"reading manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'\n"}
+[2.263694] (oak_d_detect) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[2.264445] (oak_d_detect) StdoutLine: {'line': b"writing manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'\n"}
+[2.264652] (oak_d_detect) StdoutLine: {'line': b'running build\n'}
+[2.264762] (oak_d_detect) StdoutLine: {'line': b'running build_py\n'}
+[2.264924] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build\n'}
+[2.265051] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib\n'}
+[2.265160] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect\n'}
+[2.265260] (oak_d_detect) StdoutLine: {'line': b'copying oak_d_detect/posture_detector.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect\n'}
+[2.265470] (oak_d_detect) StdoutLine: {'line': b'copying oak_d_detect/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect\n'}
+[2.265732] (oak_d_detect) StdoutLine: {'line': b'running install\n'}
+[2.275032] (oak_d_detect) StdoutLine: {'line': b'running install_lib\n'}
+[2.304356] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect\n'}
+[2.304545] (oak_d_detect) StdoutLine: {'line': b'copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect/posture_detector.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect\n'}
+[2.304768] (oak_d_detect) StdoutLine: {'line': b'copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect\n'}
+[2.305556] (oak_d_detect) StdoutLine: {'line': b'byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect/posture_detector.py to posture_detector.cpython-312.pyc\n'}
+[2.306478] (-) TimerEvent: {}
+[2.311680] (oak_d_detect) StdoutLine: {'line': b'byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect/__init__.py to __init__.cpython-312.pyc\n'}
+[2.312011] (oak_d_detect) StdoutLine: {'line': b'running install_data\n'}
+[2.312170] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/ament_index\n'}
+[2.312274] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/ament_index/resource_index\n'}
+[2.312377] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/ament_index/resource_index/packages\n'}
+[2.312473] (oak_d_detect) StdoutLine: {'line': b'copying resource/oak_d_detect -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/ament_index/resource_index/packages\n'}
+[2.312643] (oak_d_detect) StdoutLine: {'line': b'copying package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect\n'}
+[2.312802] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/launch\n'}
+[2.312914] (oak_d_detect) StdoutLine: {'line': b'copying launch/oak_d_detect.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/launch\n'}
+[2.313078] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/config\n'}
+[2.313197] (oak_d_detect) StdoutLine: {'line': b'copying config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/config\n'}
+[2.313324] (oak_d_detect) StdoutLine: {'line': b'creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/models\n'}
+[2.313424] (oak_d_detect) StdoutLine: {'line': b'copying models/best.blob -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/models\n'}
+[2.322482] (oak_d_detect) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.367906] (oak_d_detect) StdoutLine: {'line': b'Copying ../../build/oak_d_detect/oak_d_detect.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect-0.0.1-py3.12.egg-info\n'}
+[2.370780] (oak_d_detect) StdoutLine: {'line': b'running install_scripts\n'}
+[2.406600] (-) TimerEvent: {}
+[2.506971] (-) TimerEvent: {}
+[2.607250] (-) TimerEvent: {}
+[2.667083] (oak_d_detect) StdoutLine: {'line': b'Installing posture_detector script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/oak_d_detect\n'}
+[2.667598] (oak_d_detect) StdoutLine: {'line': b"writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log'\n"}
+[2.707367] (-) TimerEvent: {}
+[2.748700] (oak_d_detect) CommandEnded: {'returncode': 0}
+[2.788627] (oak_d_detect) JobEnded: {'identifier': 'oak_d_detect', 'rc': 0}
+[2.789491] (-) EventReactorShutdown: {}

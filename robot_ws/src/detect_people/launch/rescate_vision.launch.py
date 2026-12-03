@@ -1,35 +1,41 @@
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription
-from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch_ros.actions import Node
+from launch_ros.actions import ComposableNodeContainer, Node
+from launch_ros.descriptions import ComposableNode
 
 def generate_launch_description():
-    # 1. Rutas de los paquetes y archivos
-    depthai_ros_dist = get_package_share_directory('depthai_ros_driver_v3')
+    # Buscar la ruta de tu archivo de parámetros en el espacio de trabajo
     pkg_dir = get_package_share_directory('detect_people')
     config_path = os.path.join(pkg_dir, 'config', 'params.yaml')
-    
-    # 2. Forzamos el archivo params.yaml pasándolo como argumento del launch oficial
-    launch_camara_oficial = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource(
-            os.path.join(depthai_ros_dist, 'launch', 'driver.launch.py')
-        ),
-        launch_arguments={
-            'params_file': config_path  # <--- ¡ESTO OBLIGA AL DRIVER A USAR TU CONFIGURACIÓN!
-        }.items()
+
+    # Tu contenedor eficiente original migrado al driver v3
+    container = ComposableNodeContainer(
+        name='oak_container',
+        namespace='',
+        package='rclcpp_components',
+        executable='component_container',
+        composable_node_descriptions=[
+            ComposableNode(
+                package='depthai_ros_driver_v3',
+                plugin='depthai_ros_driver::Driver',
+                name='oak',
+                parameters=[config_path]
+            )
+        ],
+        output='screen',
     )
 
-    # 3. Lanzamos tu nodo de procesamiento en paralelo
-    nodo_detector_tesis = Node(
+    # Lanzamiento en paralelo de tu nodo lógico de rescate
+    nodo_detector = Node(
         package='detect_people',
         executable='detector_rescate',
         name='detector_rescate_node',
-        output='screen'
+        output='screen',
+        parameters=[{'use_sim_time': False}]
     )
 
     return LaunchDescription([
-        launch_camara_oficial,
-        nodo_detector_tesis
+        container,
+        nodo_detector
     ])

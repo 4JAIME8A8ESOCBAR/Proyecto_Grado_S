@@ -1,0 +1,22 @@
+[2.800s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_d_detect': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_d_detect build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log --install-scripts $base/lib/oak_d_detect --single-version-externally-managed install_data
+[4.024s] running egg_info
+[4.089s] writing ../../build/oak_d_detect/oak_d_detect.egg-info/PKG-INFO
+[4.090s] writing dependency_links to ../../build/oak_d_detect/oak_d_detect.egg-info/dependency_links.txt
+[4.092s] writing entry points to ../../build/oak_d_detect/oak_d_detect.egg-info/entry_points.txt
+[4.093s] writing requirements to ../../build/oak_d_detect/oak_d_detect.egg-info/requires.txt
+[4.094s] writing top-level names to ../../build/oak_d_detect/oak_d_detect.egg-info/top_level.txt
+[4.296s] reading manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'
+[4.296s] adding license file 'LICENSE'
+[4.297s] writing manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'
+[4.299s] running build
+[4.300s] running build_py
+[4.302s] running install
+[4.323s] running install_lib
+[4.437s] running install_data
+[4.438s] running install_egg_info
+[4.482s] removing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect-0.0.1-py3.12.egg-info' (and everything under it)
+[4.486s] Copying ../../build/oak_d_detect/oak_d_detect.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect-0.0.1-py3.12.egg-info
+[4.486s] running install_scripts
+[4.900s] Installing posture_detector script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/oak_d_detect
+[4.900s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log'
+[5.019s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_d_detect' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_d_detect build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log --install-scripts $base/lib/oak_d_detect --single-version-externally-managed install_data

@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating detect_people.egg-info
+writing detect_people.egg-info/PKG-INFO
+writing dependency_links to detect_people.egg-info/dependency_links.txt
+writing entry points to detect_people.egg-info/entry_points.txt
+writing requirements to detect_people.egg-info/requires.txt
+writing top-level names to detect_people.egg-info/top_level.txt
+writing manifest file 'detect_people.egg-info/SOURCES.txt'
+reading manifest file 'detect_people.egg-info/SOURCES.txt'
+writing manifest file 'detect_people.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect-people.egg-link (link to .)
+Installing detector_rescate script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/detect_people
+
+Installed /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people
+running symlink_data
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/resource/detect_people -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/launch/rescate_vision.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+symbolically linking /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config

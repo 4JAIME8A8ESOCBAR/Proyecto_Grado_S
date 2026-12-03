@@ -9,5 +9,9 @@ setup.py
 ../../build/detect_people/detect_people.egg-info/top_level.txt
 ../../build/detect_people/detect_people.egg-info/zip-safe
 config/params.yaml
+detect_people/__init__.py
+detect_people/capturador_dataset.py
+detect_people/detector_rescate.py
+detect_people/filtro_humo.py
 launch/rescate_vision.launch.py
 resource/detect_people

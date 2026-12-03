@@ -1,0 +1,646 @@
+[0.620s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.620s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8f4f9a30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8f69d9d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8f69d9d0>>, mixin_verb=('build',))
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.746s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws'
+[0.746s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extensions ['ignore', 'ignore_ament_install']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extension 'ignore'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extension 'ignore_ament_install'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extensions ['colcon_pkg']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extension 'colcon_pkg'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extensions ['colcon_meta']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extension 'colcon_meta'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extensions ['ros']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/detect_people) by extension 'ros'
+[0.813s] DEBUG:colcon.colcon_core.package_identification:Package 'src/detect_people' with type 'ros.ament_python' and name 'detect_people'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extensions ['ignore', 'ignore_ament_install']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extension 'ignore'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extension 'ignore_ament_install'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extensions ['colcon_pkg']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extension 'colcon_pkg'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extensions ['colcon_meta']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extension 'colcon_meta'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extensions ['ros']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/frontier_explorer) by extension 'ros'
+[0.816s] DEBUG:colcon.colcon_core.package_identification:Package 'src/frontier_explorer' with type 'ros.ament_cmake' and name 'frontier_explorer'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ignore'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ignore_ament_install'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['colcon_pkg']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'colcon_pkg'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['colcon_meta']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'colcon_meta'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['ros']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ros'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['cmake', 'python']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'cmake'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'python'
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['python_setup_py']
+[0.817s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'python_setup_py'
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['ignore', 'ignore_ament_install']
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ignore'
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ignore_ament_install'
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['colcon_pkg']
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'colcon_pkg'
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['colcon_meta']
+[0.818s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'colcon_meta'
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['ros']
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ros'
+[0.821s] DEBUG:colcon.colcon_core.package_identification:Package 'src/m-explore-ros2/explore' with type 'ros.ament_cmake' and name 'explore_lite'
+[0.821s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.821s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extension 'ignore'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extension 'ignore_ament_install'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extensions ['colcon_pkg']
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extension 'colcon_pkg'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extensions ['colcon_meta']
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extension 'colcon_meta'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extensions ['ros']
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore_lite_msgs) by extension 'ros'
+[0.823s] DEBUG:colcon.colcon_core.package_identification:Package 'src/m-explore-ros2/explore_lite_msgs' with type 'ros.ament_cmake' and name 'explore_lite_msgs'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['ignore', 'ignore_ament_install']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ignore'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ignore_ament_install'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['colcon_pkg']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'colcon_pkg'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['colcon_meta']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'colcon_meta'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['ros']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ros'
+[0.826s] DEBUG:colcon.colcon_core.package_identification:Package 'src/m-explore-ros2/map_merge' with type 'ros.ament_cmake' and name 'multirobot_map_merge'
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extensions ['ignore', 'ignore_ament_install']
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extension 'ignore'
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extension 'ignore_ament_install'
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extensions ['colcon_pkg']
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extension 'colcon_pkg'
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extensions ['colcon_meta']
+[0.826s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extension 'colcon_meta'
+[0.827s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extensions ['ros']
+[0.827s] Level 1:colcon.colcon_core.package_identification:_identify(src/oak_person_tracker) by extension 'ros'
+[0.828s] DEBUG:colcon.colcon_core.package_identification:Package 'src/oak_person_tracker' with type 'ros.ament_python' and name 'oak_person_tracker'
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[0.828s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[0.829s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_cmake' and name 'robot_bringup'
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extension 'ignore'
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extension 'ignore_ament_install'
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extensions ['colcon_pkg']
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extension 'colcon_pkg'
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extensions ['colcon_meta']
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extension 'colcon_meta'
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extensions ['ros']
+[0.830s] Level 1:colcon.colcon_core.package_identification:_identify(src/scanbot_description) by extension 'ros'
+[0.831s] DEBUG:colcon.colcon_core.package_identification:Package 'src/scanbot_description' with type 'ros.ament_cmake' and name 'scanbot_description'
+[0.832s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.832s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[0.832s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[0.832s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[0.833s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[0.833s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[0.833s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[0.833s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[0.833s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[0.834s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[0.834s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.834s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.834s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.834s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.834s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.883s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.883s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.890s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install
+[0.893s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 450 installed packages in /opt/ros/jazzy
+[0.895s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_args' from command line to 'None'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_target' from command line to 'None'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_clean_cache' from command line to 'False'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_clean_first' from command line to 'False'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'cmake_force_configure' from command line to 'False'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'ament_cmake_args' from command line to 'None'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'catkin_cmake_args' from command line to 'None'
+[1.017s] Level 5:colcon.colcon_core.verb:set package 'detect_people' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.017s] DEBUG:colcon.colcon_core.verb:Building package 'detect_people' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people', 'symlink_install': False, 'test_result_base': None}
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_target' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'explore_lite_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.018s] DEBUG:colcon.colcon_core.verb:Building package 'explore_lite_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore_lite_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_target' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_clean_cache' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_clean_first' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'cmake_force_configure' from command line to 'False'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'ament_cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'catkin_cmake_args' from command line to 'None'
+[1.018s] Level 5:colcon.colcon_core.verb:set package 'frontier_explorer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.018s] DEBUG:colcon.colcon_core.verb:Building package 'frontier_explorer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/frontier_explorer', 'symlink_install': False, 'test_result_base': None}
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_target' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_clean_cache' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_clean_first' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_force_configure' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'ament_cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'catkin_cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.019s] DEBUG:colcon.colcon_core.verb:Building package 'multirobot_map_merge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge', 'symlink_install': False, 'test_result_base': None}
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_target' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_clean_cache' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_clean_first' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'cmake_force_configure' from command line to 'False'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'ament_cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'catkin_cmake_args' from command line to 'None'
+[1.019s] Level 5:colcon.colcon_core.verb:set package 'oak_person_tracker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.019s] DEBUG:colcon.colcon_core.verb:Building package 'oak_person_tracker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker', 'symlink_install': False, 'test_result_base': None}
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_target' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'scanbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.020s] DEBUG:colcon.colcon_core.verb:Building package 'scanbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/scanbot_description', 'symlink_install': False, 'test_result_base': None}
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[1.020s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.021s] DEBUG:colcon.colcon_core.verb:Building package 'sllidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/sllidar_ros2', 'symlink_install': False, 'test_result_base': None}
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_target' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_clean_cache' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_clean_first' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_force_configure' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'ament_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'catkin_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.021s] DEBUG:colcon.colcon_core.verb:Building package 'explore_lite' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore', 'symlink_install': False, 'test_result_base': None}
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.021s] DEBUG:colcon.colcon_core.verb:Building package 'robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup', 'merge_install': False, 'path': '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[1.022s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.023s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.023s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore_lite_msgs' with build type 'ament_cmake'
+[1.023s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore_lite_msgs'
+[1.033s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.033s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.033s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.041s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/sllidar_ros2' with build type 'ament_cmake'
+[1.041s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/sllidar_ros2'
+[1.042s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.042s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.049s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people' with build type 'ament_python'
+[1.050s] Level 1:colcon.colcon_core.shell:create_environment_hook('detect_people', 'ament_prefix_path')
+[1.050s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/ament_prefix_path.ps1'
+[1.053s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/ament_prefix_path.dsv'
+[1.055s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/ament_prefix_path.sh'
+[1.057s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.057s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.065s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/frontier_explorer' with build type 'ament_cmake'
+[1.065s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/frontier_explorer'
+[1.065s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.065s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.078s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs -- -j4 -l4
+[1.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2 -- -j4 -l4
+[1.565s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people'
+[1.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.566s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.590s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer -- -j4 -l4
+[1.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2 -- -j4 -l4
+[1.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2
+[1.806s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer -- -j4 -l4
+[1.815s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer
+[1.914s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[1.915s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/sllidar_ros2
+[1.932s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2' for CMake module files
+[1.933s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2' for CMake config files
+[1.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[1.934s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[1.935s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[1.935s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[1.936s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib'
+[1.936s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/bin'
+[1.936s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[1.937s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[1.937s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/bin'
+[1.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[1.941s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[1.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[1.945s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[1.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[1.951s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[1.953s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[1.953s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2' for CMake module files
+[1.954s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2' for CMake config files
+[1.955s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[1.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[1.956s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[1.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[1.958s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib'
+[1.958s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/bin'
+[1.958s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[1.958s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[1.959s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/bin'
+[1.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[1.961s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[1.961s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[1.962s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[1.963s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[1.964s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[1.966s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge' with build type 'ament_cmake'
+[1.966s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/map_merge'
+[1.966s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.966s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.977s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(frontier_explorer)
+[1.977s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer' for CMake module files
+[1.978s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer' for CMake config files
+[1.978s] Level 1:colcon.colcon_core.shell:create_environment_hook('frontier_explorer', 'cmake_prefix_path')
+[1.979s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.ps1'
+[1.980s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer
+[1.980s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.dsv'
+[1.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.sh'
+[1.982s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/bin'
+[1.982s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/lib/pkgconfig/frontier_explorer.pc'
+[1.983s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/lib/python3.12/site-packages'
+[1.983s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/bin'
+[1.984s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.ps1'
+[1.985s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.dsv'
+[1.986s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.sh'
+[1.990s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.bash'
+[1.991s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.zsh'
+[1.992s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/colcon-core/packages/frontier_explorer)
+[1.993s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(frontier_explorer)
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer' for CMake module files
+[1.994s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer' for CMake config files
+[1.994s] Level 1:colcon.colcon_core.shell:create_environment_hook('frontier_explorer', 'cmake_prefix_path')
+[1.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.ps1'
+[1.996s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.dsv'
+[1.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/hook/cmake_prefix_path.sh'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/bin'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/lib/pkgconfig/frontier_explorer.pc'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/lib/python3.12/site-packages'
+[1.998s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/bin'
+[1.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.ps1'
+[1.999s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.dsv'
+[2.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.sh'
+[2.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.bash'
+[2.001s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/frontier_explorer/package.zsh'
+[2.001s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer/share/colcon-core/packages/frontier_explorer)
+[2.002s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker' with build type 'ament_python'
+[2.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('oak_person_tracker', 'ament_prefix_path')
+[2.003s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/ament_prefix_path.ps1'
+[2.004s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/ament_prefix_path.dsv'
+[2.005s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/ament_prefix_path.sh'
+[2.007s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.007s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge -- -j4 -l4
+[2.561s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker'
+[2.562s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.562s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs -- -j4 -l4
+[2.580s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs
+[2.624s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge -- -j4 -l4
+[2.635s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge
+[2.739s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(multirobot_map_merge)
+[2.739s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge' for CMake module files
+[2.740s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge
+[2.741s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge' for CMake config files
+[2.742s] Level 1:colcon.colcon_core.shell:create_environment_hook('multirobot_map_merge', 'cmake_prefix_path')
+[2.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.ps1'
+[2.744s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.dsv'
+[2.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.sh'
+[2.746s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib'
+[2.746s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/bin'
+[2.746s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/pkgconfig/multirobot_map_merge.pc'
+[2.747s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/python3.12/site-packages'
+[2.747s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/bin'
+[2.748s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.ps1'
+[2.749s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv'
+[2.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.sh'
+[2.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.bash'
+[2.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.zsh'
+[2.752s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/colcon-core/packages/multirobot_map_merge)
+[2.753s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(multirobot_map_merge)
+[2.753s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge' for CMake module files
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge' for CMake config files
+[2.754s] Level 1:colcon.colcon_core.shell:create_environment_hook('multirobot_map_merge', 'cmake_prefix_path')
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.ps1'
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.dsv'
+[2.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.sh'
+[2.756s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib'
+[2.756s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/bin'
+[2.757s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/pkgconfig/multirobot_map_merge.pc'
+[2.757s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib/python3.12/site-packages'
+[2.757s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/bin'
+[2.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.ps1'
+[2.759s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv'
+[2.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.sh'
+[2.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.bash'
+[2.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.zsh'
+[2.761s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/share/colcon-core/packages/multirobot_map_merge)
+[2.762s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/scanbot_description' with build type 'ament_cmake'
+[2.762s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/scanbot_description'
+[2.762s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.762s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.784s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description -- -j4 -l4
+[2.886s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description -- -j4 -l4
+[2.895s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description
+[2.905s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite_msgs)
+[2.905s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs' for CMake module files
+[2.906s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs' for CMake config files
+[2.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs
+[2.908s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'cmake_prefix_path')
+[2.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.ps1'
+[2.909s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.dsv'
+[2.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.sh'
+[2.911s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib'
+[2.912s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'ld_library_path_lib')
+[2.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.ps1'
+[2.912s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.dsv'
+[2.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.sh'
+[2.913s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/bin'
+[2.913s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/pkgconfig/explore_lite_msgs.pc'
+[2.914s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages'
+[2.914s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'pythonpath')
+[2.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.ps1'
+[2.915s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.dsv'
+[2.916s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.sh'
+[2.917s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/bin'
+[2.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.ps1'
+[2.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.dsv'
+[2.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.sh'
+[2.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.bash'
+[2.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.zsh'
+[2.921s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/colcon-core/packages/explore_lite_msgs)
+[2.921s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite_msgs)
+[2.922s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs' for CMake module files
+[2.923s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs' for CMake config files
+[2.923s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'cmake_prefix_path')
+[2.924s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.ps1'
+[2.924s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.dsv'
+[2.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/cmake_prefix_path.sh'
+[2.925s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib'
+[2.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'ld_library_path_lib')
+[2.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.ps1'
+[2.926s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.dsv'
+[2.927s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/ld_library_path_lib.sh'
+[2.927s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/bin'
+[2.927s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/pkgconfig/explore_lite_msgs.pc'
+[2.927s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages'
+[2.928s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite_msgs', 'pythonpath')
+[2.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.ps1'
+[2.928s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.dsv'
+[2.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/hook/pythonpath.sh'
+[2.930s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/bin'
+[2.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.ps1'
+[2.931s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.dsv'
+[2.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.sh'
+[2.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.bash'
+[2.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/explore_lite_msgs/package.zsh'
+[2.933s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/share/colcon-core/packages/explore_lite_msgs)
+[2.933s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore' with build type 'ament_cmake'
+[2.934s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore'
+[2.934s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.934s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite -- -j4 -l4
+[2.998s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scanbot_description)
+[2.999s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description' for CMake module files
+[3.001s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description' for CMake config files
+[3.001s] Level 1:colcon.colcon_core.shell:create_environment_hook('scanbot_description', 'cmake_prefix_path')
+[3.002s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.ps1'
+[3.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description
+[3.003s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.dsv'
+[3.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.sh'
+[3.005s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/bin'
+[3.005s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/lib/pkgconfig/scanbot_description.pc'
+[3.006s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/lib/python3.12/site-packages'
+[3.006s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/bin'
+[3.007s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.ps1'
+[3.008s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.dsv'
+[3.009s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.sh'
+[3.009s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.bash'
+[3.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.zsh'
+[3.010s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/colcon-core/packages/scanbot_description)
+[3.012s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scanbot_description)
+[3.013s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description' for CMake module files
+[3.013s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description' for CMake config files
+[3.014s] Level 1:colcon.colcon_core.shell:create_environment_hook('scanbot_description', 'cmake_prefix_path')
+[3.014s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.ps1'
+[3.015s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.dsv'
+[3.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/hook/cmake_prefix_path.sh'
+[3.016s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/bin'
+[3.016s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/lib/pkgconfig/scanbot_description.pc'
+[3.017s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/lib/python3.12/site-packages'
+[3.017s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/bin'
+[3.018s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.ps1'
+[3.018s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.dsv'
+[3.019s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.sh'
+[3.019s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.bash'
+[3.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/scanbot_description/package.zsh'
+[3.020s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description/share/colcon-core/packages/scanbot_description)
+[3.021s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/robot_bringup' with build type 'ament_cmake'
+[3.021s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/robot_bringup'
+[3.021s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.021s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.040s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup -- -j4 -l4
+[3.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup -- -j4 -l4
+[3.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup
+[3.269s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_bringup)
+[3.270s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup' for CMake module files
+[3.271s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup' for CMake config files
+[3.271s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/robot_bringup
+[3.272s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'cmake_prefix_path')
+[3.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.ps1'
+[3.274s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.dsv'
+[3.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.sh'
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/bin'
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/lib/pkgconfig/robot_bringup.pc'
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/lib/python3.12/site-packages'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/bin'
+[3.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.ps1'
+[3.279s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.dsv'
+[3.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.sh'
+[3.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.bash'
+[3.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.zsh'
+[3.283s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/colcon-core/packages/robot_bringup)
+[3.284s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_bringup)
+[3.285s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup' for CMake module files
+[3.285s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup' for CMake config files
+[3.286s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'cmake_prefix_path')
+[3.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.ps1'
+[3.287s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.dsv'
+[3.288s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/hook/cmake_prefix_path.sh'
+[3.289s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/bin'
+[3.289s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/lib/pkgconfig/robot_bringup.pc'
+[3.289s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/lib/python3.12/site-packages'
+[3.290s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/bin'
+[3.291s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.ps1'
+[3.292s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.dsv'
+[3.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.sh'
+[3.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.bash'
+[3.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/robot_bringup/package.zsh'
+[3.295s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup/share/colcon-core/packages/robot_bringup)
+[3.302s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite -- -j4 -l4
+[3.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite
+[3.379s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite)
+[3.380s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite' for CMake module files
+[3.381s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite' for CMake config files
+[3.382s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/robot_bringup:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/sllidar_ros2:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/scanbot_description:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/frontier_explorer:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/multirobot_map_merge/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite
+[3.383s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite', 'cmake_prefix_path')
+[3.383s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.ps1'
+[3.384s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.dsv'
+[3.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.sh'
+[3.385s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib'
+[3.385s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/bin'
+[3.385s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib/pkgconfig/explore_lite.pc'
+[3.386s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib/python3.12/site-packages'
+[3.386s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/bin'
+[3.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.ps1'
+[3.388s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.dsv'
+[3.388s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.sh'
+[3.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.bash'
+[3.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.zsh'
+[3.396s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/colcon-core/packages/explore_lite)
+[3.398s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite)
+[3.398s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite' for CMake module files
+[3.399s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite' for CMake config files
+[3.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite', 'cmake_prefix_path')
+[3.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.ps1'
+[3.401s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.dsv'
+[3.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.sh'
+[3.403s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib'
+[3.403s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/bin'
+[3.403s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib/pkgconfig/explore_lite.pc'
+[3.404s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/lib/python3.12/site-packages'
+[3.404s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/bin'
+[3.405s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.ps1'
+[3.406s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.dsv'
+[3.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.sh'
+[3.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.bash'
+[3.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/explore_lite/package.zsh'
+[3.408s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite/share/colcon-core/packages/explore_lite)
+[3.990s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/detect_people build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log --single-version-externally-managed install_data
+[3.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_person_tracker build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/install.log --single-version-externally-managed install_data
+[4.957s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker' for CMake module files
+[4.957s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_person_tracker build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/install.log --single-version-externally-managed install_data
+[4.958s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker' for CMake config files
+[4.960s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib'
+[4.960s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/bin'
+[4.960s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/pkgconfig/oak_person_tracker.pc'
+[4.960s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages'
+[4.960s] Level 1:colcon.colcon_core.shell:create_environment_hook('oak_person_tracker', 'pythonpath')
+[4.961s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/pythonpath.ps1'
+[4.961s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/pythonpath.dsv'
+[4.963s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/hook/pythonpath.sh'
+[4.964s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/bin'
+[4.964s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(oak_person_tracker)
+[4.964s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/package.ps1'
+[4.965s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/package.dsv'
+[4.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/package.sh'
+[4.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/package.bash'
+[4.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/oak_person_tracker/package.zsh'
+[4.968s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/share/colcon-core/packages/oak_person_tracker)
+[4.969s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people' for CMake module files
+[4.971s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/detect_people build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log --single-version-externally-managed install_data
+[4.971s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people' for CMake config files
+[4.972s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib'
+[4.972s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/bin'
+[4.972s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/pkgconfig/detect_people.pc'
+[4.972s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages'
+[4.972s] Level 1:colcon.colcon_core.shell:create_environment_hook('detect_people', 'pythonpath')
+[4.973s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/pythonpath.ps1'
+[4.973s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/pythonpath.dsv'
+[4.974s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/hook/pythonpath.sh'
+[4.975s] Level 1:colcon.colcon_core.environment:checking '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/bin'
+[4.976s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(detect_people)
+[4.976s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.ps1'
+[4.977s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.dsv'
+[4.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.sh'
+[4.978s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.bash'
+[4.982s] INFO:colcon.colcon_core.shell:Creating package script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/package.zsh'
+[4.983s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/colcon-core/packages/detect_people)
+[4.984s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.985s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.985s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.985s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.986s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.986s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/local_setup.ps1'
+[4.988s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/_local_setup_util_ps1.py'
+[4.991s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/setup.ps1'
+[4.994s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/local_setup.sh'
+[4.997s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/_local_setup_util_sh.py'
+[4.998s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/setup.sh'
+[5.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/local_setup.bash'
+[5.003s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/setup.bash'
+[5.005s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/local_setup.zsh'
+[5.007s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/setup.zsh'

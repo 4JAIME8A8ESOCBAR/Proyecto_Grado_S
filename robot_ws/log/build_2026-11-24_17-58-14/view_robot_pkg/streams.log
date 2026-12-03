@@ -1,0 +1,19 @@
+[8.384s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/view_robot_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/view_robot_pkg build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log --install-scripts $base/lib/view_robot_pkg --single-version-externally-managed install_data
+[9.339s] running egg_info
+[9.380s] writing ../../build/view_robot_pkg/view_robot_pkg.egg-info/PKG-INFO
+[9.381s] writing dependency_links to ../../build/view_robot_pkg/view_robot_pkg.egg-info/dependency_links.txt
+[9.381s] writing requirements to ../../build/view_robot_pkg/view_robot_pkg.egg-info/requires.txt
+[9.381s] writing top-level names to ../../build/view_robot_pkg/view_robot_pkg.egg-info/top_level.txt
+[9.525s] reading manifest file '../../build/view_robot_pkg/view_robot_pkg.egg-info/SOURCES.txt'
+[9.530s] writing manifest file '../../build/view_robot_pkg/view_robot_pkg.egg-info/SOURCES.txt'
+[9.530s] running build
+[9.531s] running build_py
+[9.532s] running install
+[9.547s] running install_lib
+[9.590s] running install_data
+[9.590s] running install_egg_info
+[9.630s] removing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[9.631s] Copying ../../build/view_robot_pkg/view_robot_pkg.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg-0.0.0-py3.12.egg-info
+[9.633s] running install_scripts
+[9.962s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log'
+[10.060s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/view_robot_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/view_robot_pkg build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log --install-scripts $base/lib/view_robot_pkg --single-version-externally-managed install_data

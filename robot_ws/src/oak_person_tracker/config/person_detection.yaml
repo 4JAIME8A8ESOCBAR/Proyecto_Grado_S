@@ -1,0 +1,28 @@
+/**:
+  ros__parameters:
+    camera:
+      i_pipeline_type: SpatialDetection   
+      i_nn_type: spatial      
+      i_enable_imu: false     
+      i_enable_ir_laser: true 
+      i_enable_nn: true
+      i_nn_confidence_threshold: 0.5 # Filtro de confianza: descarta cualquier detección con menos del 50% de certeza.
+    rgb:
+      i_fps: 30.0          
+      i_resolution: 1080p  
+      i_preview_size: 300  
+    # Configuración de visión estéreo para la profundidad 3D
+    stereo: 
+      i_align_depth: true    # Alinea geométricamente el mapa de profundidad para que cada píxel de profundidad coincida exactamente con la imagen RGB.
+      i_subpixel: true       # Melora la precisión de la profundidad a distancias largas mediante cálculo subpíxel. 
+      i_lr_check: true       # Left-Right Check: Compara las imágenes del lente izquierdo y derecho para descartar mediciones de profundidad falsas en bordes.
+      i_depth_filter_size: 5 # Tamaño del filtro espacial para suavizar el ruido en el mapa de profundidad.
+    pointcloud:
+      i_enable: true
+    nn:
+      i_enable: true
+      i_nn_config_path: depthai_ros_driver_v3/person_detection  # Carga un modelo         # Especifica la ruta del archivo JSON/YAML de configuración interna del modelo de IA dentro del driver.
+      i_disable_spatial_calculation: false  # Mantiene activo el cálculo de distancia física ($Z$) del objeto detectado.
+      i_spatial_calc_img_fx: 0 
+      i_depth_threshold_low: 200     
+      i_depth_threshold_high: 10000  # Rango de profundidad válido para la IA en milímetros (entre 0.2m y 10m).
