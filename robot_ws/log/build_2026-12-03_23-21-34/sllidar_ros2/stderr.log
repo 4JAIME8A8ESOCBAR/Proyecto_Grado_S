@@ -1,0 +1,5 @@
+gmake[2]: *** [CMakeFiles/sllidar_node.dir/build.make:460: CMakeFiles/sllidar_node.dir/depend] Interrupt
+gmake[2]: *** [CMakeFiles/sllidar_client.dir/build.make:204: CMakeFiles/sllidar_client.dir/depend] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:138: CMakeFiles/sllidar_node.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:164: CMakeFiles/sllidar_client.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

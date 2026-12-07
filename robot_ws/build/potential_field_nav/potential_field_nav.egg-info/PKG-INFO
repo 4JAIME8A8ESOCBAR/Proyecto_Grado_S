@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: potential-field-nav
+Version: 0.0.0
+Summary: Potential field navigation for real differential robot (RPLIDAR A1 + OAK-D)
+Maintainer: andres
+Maintainer-email: jaime.escobar.c@ucb.edu.bo
+License: TODO
+Provides-Extra: test

@@ -1,0 +1,6 @@
+gmake[1]: *** [CMakeFiles/Makefile2:234: CMakeFiles/explore_lite_msgs__rosidl_generator_type_description.dir/all] Interrupt
+gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_explore_lite_msgs.dir/build.make:85: CMakeFiles/ament_cmake_python_symlink_explore_lite_msgs.dir/depend] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:470: CMakeFiles/ament_cmake_python_symlink_explore_lite_msgs.dir/all] Interrupt
+gmake[2]: *** [/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/explore_lite_msgs__rs/CMakeFiles/explore_lite_msgs__rs.dir/build.make:114: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/explore_lite_msgs__rs/CMakeFiles/explore_lite_msgs__rs.dir/depend] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:665: explore_lite_msgs__rs/CMakeFiles/explore_lite_msgs__rs.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

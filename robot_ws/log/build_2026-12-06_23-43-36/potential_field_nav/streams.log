@@ -1,0 +1,41 @@
+[1.924s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/potential_field_nav': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/potential_field_nav build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/install.log --install-scripts $base/lib/potential_field_nav --single-version-externally-managed install_data
+[2.531s] running egg_info
+[2.533s] creating ../../build/potential_field_nav/potential_field_nav.egg-info
+[2.560s] writing ../../build/potential_field_nav/potential_field_nav.egg-info/PKG-INFO
+[2.561s] writing dependency_links to ../../build/potential_field_nav/potential_field_nav.egg-info/dependency_links.txt
+[2.561s] writing entry points to ../../build/potential_field_nav/potential_field_nav.egg-info/entry_points.txt
+[2.562s] writing requirements to ../../build/potential_field_nav/potential_field_nav.egg-info/requires.txt
+[2.562s] writing top-level names to ../../build/potential_field_nav/potential_field_nav.egg-info/top_level.txt
+[2.562s] writing manifest file '../../build/potential_field_nav/potential_field_nav.egg-info/SOURCES.txt'
+[2.624s] reading manifest file '../../build/potential_field_nav/potential_field_nav.egg-info/SOURCES.txt'
+[2.625s] writing manifest file '../../build/potential_field_nav/potential_field_nav.egg-info/SOURCES.txt'
+[2.626s] running build
+[2.626s] running build_py
+[2.626s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build
+[2.627s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib
+[2.627s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib/potential_field_nav
+[2.628s] copying potential_field_nav/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib/potential_field_nav
+[2.628s] copying potential_field_nav/physical_navigator.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib/potential_field_nav
+[2.629s] running install
+[2.639s] running install_lib
+[2.672s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav
+[2.672s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib/potential_field_nav/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav
+[2.673s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build/lib/potential_field_nav/physical_navigator.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav
+[2.673s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav/__init__.py to __init__.cpython-312.pyc
+[2.673s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav/physical_navigator.py to physical_navigator.cpython-312.pyc
+[2.678s] running install_data
+[2.678s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/ament_index
+[2.679s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/ament_index/resource_index
+[2.679s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/ament_index/resource_index/packages
+[2.679s] copying resource/potential_field_nav -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/ament_index/resource_index/packages
+[2.680s] copying package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/potential_field_nav
+[2.680s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/potential_field_nav/launch
+[2.680s] copying launch/potential_field_nav.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/potential_field_nav/launch
+[2.681s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/potential_field_nav/config
+[2.681s] copying config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/share/potential_field_nav/config
+[2.681s] running install_egg_info
+[2.718s] Copying ../../build/potential_field_nav/potential_field_nav.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages/potential_field_nav-0.0.0-py3.12.egg-info
+[2.718s] running install_scripts
+[3.186s] Installing potential_field_navigator script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/potential_field_nav
+[3.187s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/install.log'
+[3.275s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/potential_field_nav' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/potential_field_nav/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/potential_field_nav build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/potential_field_nav/install.log --install-scripts $base/lib/potential_field_nav --single-version-externally-managed install_data

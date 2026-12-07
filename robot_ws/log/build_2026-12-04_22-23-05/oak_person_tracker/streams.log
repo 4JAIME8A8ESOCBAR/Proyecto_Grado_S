@@ -1,0 +1,21 @@
+[2.184s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_person_tracker build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/install.log --install-scripts $base/lib/oak_person_tracker --single-version-externally-managed install_data
+[2.988s] running egg_info
+[3.042s] writing ../../build/oak_person_tracker/oak_person_tracker.egg-info/PKG-INFO
+[3.042s] writing dependency_links to ../../build/oak_person_tracker/oak_person_tracker.egg-info/dependency_links.txt
+[3.043s] writing entry points to ../../build/oak_person_tracker/oak_person_tracker.egg-info/entry_points.txt
+[3.043s] writing requirements to ../../build/oak_person_tracker/oak_person_tracker.egg-info/requires.txt
+[3.043s] writing top-level names to ../../build/oak_person_tracker/oak_person_tracker.egg-info/top_level.txt
+[3.151s] reading manifest file '../../build/oak_person_tracker/oak_person_tracker.egg-info/SOURCES.txt'
+[3.152s] writing manifest file '../../build/oak_person_tracker/oak_person_tracker.egg-info/SOURCES.txt'
+[3.153s] running build
+[3.153s] running build_py
+[3.153s] running install
+[3.165s] running install_lib
+[3.206s] running install_data
+[3.206s] running install_egg_info
+[3.249s] removing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages/oak_person_tracker-0.0.1-py3.12.egg-info' (and everything under it)
+[3.252s] Copying ../../build/oak_person_tracker/oak_person_tracker.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages/oak_person_tracker-0.0.1-py3.12.egg-info
+[3.252s] running install_scripts
+[3.608s] Installing person_detector script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/oak_person_tracker
+[3.608s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/install.log'
+[3.740s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_person_tracker' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_person_tracker build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_person_tracker/install.log --install-scripts $base/lib/oak_person_tracker --single-version-externally-managed install_data
