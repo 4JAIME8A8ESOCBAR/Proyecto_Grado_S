@@ -1117,12 +1117,12 @@ CMakeFiles/explore.dir/src/costmap_client.cpp.o: /home/raspandres/Documents/Proy
   /usr/lib/gcc/aarch64-linux-gnu/13/include/syslimits.h
 
 CMakeFiles/explore.dir/src/explore.cpp.o: /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/src/explore.cpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__builder.hpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__struct.hpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__traits.hpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__type_support.hpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/explore_status.hpp \
-  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__builder.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__traits.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.hpp \
+  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
   /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/include/explore/costmap_client.h \
   /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/include/explore/explore.h \
   /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h \
@@ -3503,8 +3503,6 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 
 /opt/ros/jazzy/include/rcl_action/rcl_action/goal_state_machine.h:
 
-/opt/ros/jazzy/include/rcl_action/rcl_action/goal_handle.h:
-
 /opt/ros/jazzy/include/rcl_action/rcl_action/action_server.h:
 
 /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.hpp:
@@ -3561,11 +3559,15 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 
 /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/include/explore/explore.h:
 
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
+/opt/ros/jazzy/include/rcl_action/rcl_action/goal_handle.h:
 
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/explore_status.hpp:
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.hpp:
 
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__traits.hpp:
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.hpp:
+
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__traits.hpp:
+
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__builder.hpp:
 
 /usr/lib/gcc/aarch64-linux-gnu/13/include/syslimits.h:
 
@@ -3888,8 +3890,6 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameter_types__traits.hpp:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h:
-
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__type_support.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__builder.hpp:
 
@@ -4284,8 +4284,6 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_pose__traits.hpp:
 
 /opt/ros/jazzy/include/class_loader/class_loader/meta_object.hpp:
-
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__struct.hpp:
 
 /opt/ros/jazzy/include/nav2_costmap_2d/nav2_costmap_2d/footprint_collision_checker.hpp:
 
@@ -4833,8 +4831,6 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 
 /usr/include/c++/13/bits/stringfwd.h:
 
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__builder.hpp:
-
 /opt/ros/jazzy/include/rclcpp/rclcpp/create_timer.hpp:
 
 /usr/include/c++/13/cerrno:
@@ -4872,6 +4868,8 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 /opt/ros/jazzy/include/rmw/rmw/error_handling.h:
 
 /opt/ros/jazzy/include/rmw/rmw/event.h:
+
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
 
 /opt/ros/jazzy/include/rmw/rmw/events_statuses/events_statuses.h:
 
@@ -5308,6 +5306,8 @@ CMakeFiles/explore.dir/src/frontier_search.cpp.o: /home/raspandres/Documents/Pro
 /usr/include/aarch64-linux-gnu/bits/stdio_lim.h:
 
 /usr/include/aarch64-linux-gnu/bits/struct_mutex.h:
+
+/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/struct_rwlock.h:
 

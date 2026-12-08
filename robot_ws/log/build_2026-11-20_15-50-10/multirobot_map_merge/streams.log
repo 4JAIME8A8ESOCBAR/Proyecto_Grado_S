@@ -1,7 +1,0 @@
-[0.039s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_person_tracker:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people:/home/raspandres/robot_ws/install/turtlebot3_teleop:/home/raspandres/robot_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/multirobot_map_merge -- -j4 -l4
-[0.200s] gmake[1]: *** [CMakeFiles/Makefile2:265: gtest/CMakeFiles/gtest_main.dir/all] Interrupt
-[0.200s] gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:109: gtest/CMakeFiles/gtest.dir/depend] Interrupt
-[0.200s] gmake[1]: *** [CMakeFiles/Makefile2:238: gtest/CMakeFiles/gtest.dir/all] Interrupt
-[0.207s] gmake[2]: *** [CMakeFiles/combine_grids.dir/build.make:141: CMakeFiles/combine_grids.dir/depend] Interrupt
-[0.210s] gmake[1]: *** [CMakeFiles/Makefile2:158: CMakeFiles/combine_grids.dir/all] Interrupt
-[0.210s] gmake: *** [Makefile:146: all] Interrupt

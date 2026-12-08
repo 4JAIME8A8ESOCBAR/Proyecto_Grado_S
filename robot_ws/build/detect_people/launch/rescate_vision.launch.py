@@ -1,1 +1,0 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/detect_people/launch/rescate_vision.launch.py

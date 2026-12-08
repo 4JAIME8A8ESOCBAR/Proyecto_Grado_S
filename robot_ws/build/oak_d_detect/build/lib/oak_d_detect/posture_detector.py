@@ -20,8 +20,10 @@
 import json
 import os
 import array
+import csv
 import tarfile
 import tempfile
+import time
 
 import cv2
 import numpy as np
@@ -30,6 +32,9 @@ from ament_index_python.packages import get_package_share_directory
 from rclpy.node import Node
 from sensor_msgs.msg import Image
 from vision_msgs.msg import Detection2D, Detection2DArray, ObjectHypothesisWithPose
+from visualization_msgs.msg import Marker, MarkerArray
+from geometry_msgs.msg import Vector3
+from std_msgs.msg import ColorRGBA
 
 import depthai as dai
 
@@ -65,6 +70,24 @@ class PostureDetector(Node):
         self.declare_parameter('horizontal_fov_deg', 69.0) # FOV aprox. de la RGB
         self.declare_parameter('vertical_fov_deg', 54.0)
         self.declare_parameter('publish_image', True)      # publicar imagen con cajas
+        # --- integracion con RViz2: figura de la persona detectada ---
+        self.declare_parameter('person_confirm_frames', 4)   # detecciones consecutivas para confirmar
+        self.declare_parameter('person_dist_tol', 0.05)     # tolerancia (m) de estabilidad
+        self.declare_parameter('marker_frame', 'base_link') # frame de RViz2 para la figura
+        self.declare_parameter('marker_radius', 0.1)        # radio de la figura (m)
+        # --- Guardado CSV (se reinicia/limpia en cada ejecucion) ---
+        self.declare_parameter('save_csv', True)
+        self.declare_parameter('csv_path', '/tmp/oak_person_detections.csv')
+        self.person_confirm_frames = int(self.get_parameter('person_confirm_frames').value)
+        self.person_dist_tol = float(self.get_parameter('person_dist_tol').value)
+        self.marker_frame = str(self.get_parameter('marker_frame').value)
+        self.marker_radius = float(self.get_parameter('marker_radius').value)
+        self.save_csv = bool(self.get_parameter('save_csv').value)
+        self.csv_path = str(self.get_parameter('csv_path').value)
+        self._csv_file = None
+        self._csv_writer = None
+        if self.save_csv:
+            self._init_csv()
 
         self.class_names = list(self.get_parameter('class_names').value)
         self.conf_thr = float(self.get_parameter('confidence_threshold').value)
@@ -94,6 +117,12 @@ class PostureDetector(Node):
         self.pub_img = None
         if self.publish_image:
             self.pub_img = self.create_publisher(Image, '/oak/rgb/image_annotated', 10)
+        # Visualizacion en RViz2: figura de la persona detectada.
+        self.pub_marker = self.create_publisher(MarkerArray, '/oak/person_marker', 10)
+        # Estado de estabilidad de la deteccion personal (criterio Rviz2).
+        self.stable_dist = None   # distancia actual confirmada (m)
+        self.stable_n = 0         # cuantas detecciones consecutivas estan estables
+        self.stable_det = None   # deteccion (dict) de la persona actual
 
         # ------------------------- modelo + pipeline -----------------------
         self.blob_path = self._resolve_blob()
@@ -216,7 +245,7 @@ class PostureDetector(Node):
         rgb_out.link(stereo.inputAlignTo)
         stereo.inputAlignTo.setBlocking(False)
 
-        # ---- colas hacia el host ------------------------------------------
+        # ---- colas hacia el host -----------  -------------------------------
         q_nn = nn.out.createOutputQueue()
         q_depth = stereo.depth.createOutputQueue()
         q_rgb = rgb_out.createOutputQueue() if self.publish_image else None
@@ -356,6 +385,84 @@ class PostureDetector(Node):
             return None
         return float(np.median(valid)) / 1000.0   # mm -> m
 
+    # ------------------------------------------------------------ CSV logging
+    def _init_csv(self):
+        """Crea (o resetea) el CSV en cada ejecucion del nodo."""
+        try:
+            csv_dir = os.path.dirname(self.csv_path)
+            if csv_dir:
+                os.makedirs(csv_dir, exist_ok=True)
+            # modo 'w' => se reinicia/limpia al ejecutar el codigo
+            self._csv_file = open(self.csv_path, 'w', newline='')
+            self._csv_writer = csv.writer(self._csv_file)
+            self._csv_writer.writerow([
+                'timestamp_iso', 'unix_time', 'label', 'score', 'distance_m',
+                'x_m', 'y_m', 'z_m', 'frame_id'
+            ])
+            self._csv_file.flush()
+            self.get_logger().info(f'CSV de detecciones reiniciado: {self.csv_path}')
+        except Exception as e:
+            self.get_logger().error(f'No se pudo crear CSV ({self.csv_path}): {e}')
+            self._csv_file = None
+            self._csv_writer = None
+
+    def _log_detection_csv(self, label, score, dist, x, y, z, frame_id):
+        if not self._csv_writer:
+            return
+        try:
+            now = time.time()
+            iso = time.strftime('%Y-%m-%dT%H:%M:%S', time.localtime(now)) + f'.{int((now % 1)*1000):03d}'
+            self._csv_writer.writerow([
+                iso, f'{now:.3f}', label, f'{float(score):.4f}', f'{float(dist):.3f}',
+                f'{float(x):.3f}', f'{float(y):.3f}', f'{float(z):.3f}', frame_id
+            ])
+            self._csv_file.flush()
+        except Exception as e:
+            self.get_logger().error(f'Error escribiendo CSV: {e}')
+
+    # ------------------------------------------------------------ visualization
+    def _publish_marker(self, label, dist):
+        """Publica la figura de la persona detectada en RViz2 (topico /oak/person_marker).
+
+        La figura es una esfera pequena (marker_radius) en el frame indicado por
+        marker_frame, posicionada en la distancia calculada desde el robot.
+        """
+        marker = Marker()
+        marker.header.frame_id = self.marker_frame
+        marker.header.stamp = self.get_clock().now().to_msg()
+        marker.ns = 'person'
+        marker.id = 1
+        marker.type = Marker.SPHERE
+        marker.action = Marker.ADD
+        marker.pose.position.x = float(dist)   # distancia hacia la persona -> +X (hacia adelante del base_link)
+        marker.pose.position.y = 0.0
+        marker.pose.position.z = 0.0
+        marker.scale = Vector3(x=self.marker_radius, y=self.marker_radius, z=self.marker_radius)
+        color = ColorRGBA(r=0.0, g=0.0, b=0.0, a=0.9)
+        if str(label) == 'standing':
+            color.g = 1.0
+        elif str(label) == 'lying':
+            color.b = 1.0
+        marker.color = color
+        arr = MarkerArray()
+        arr.markers.append(marker)
+        self.pub_marker.publish(arr)
+        self.get_logger().info(f'Persona detectada (estabilizada) -> {label} a {dist:.2f} m',
+                               throttle_duration_sec=1.0)
+
+    def _publish_marker_clear(self):
+        """Elimina la figura cuando no hay persona confirmada."""
+        marker = Marker()
+        marker.header.frame_id = self.marker_frame
+        marker.header.stamp = self.get_clock().now().to_msg()
+        marker.ns = 'person'
+        marker.id = 1
+        marker.type = Marker.SPHERE
+        marker.action = Marker.DELETE
+        arr = MarkerArray()
+        arr.markers.append(marker)
+        self.pub_marker.publish(arr)
+
     # -------------------------------------------------------------- publish
     def _to_imgmsg(self, img, header):
         """Convierte un numpy uint8 BGR (H,W,3) en sensor_msgs/Image.
@@ -436,11 +543,63 @@ class PostureDetector(Node):
         if annotated is not None and self.pub_img is not None:
             self.pub_img.publish(self._to_imgmsg(annotated, msg.header))
 
+        # --------------------- integracion RViz2: persona confirmada ------
+        # Criterio: 4 detecciones consecutivas con la misma distancia
+        # (en rango -person_dist_tol .. +person_dist_tol). Hasta que no se
+        # confirme, NO se publica la figura en Rviz2.
+        best_det = None
+        best_dist = None
+        for det in detections:
+            x1, y1, x2, y2 = det['bbox']
+            u = (x1 + x2) / 2.0
+            v = (y1 + y2) / 2.0
+            dist = self._distance_at(u, v)
+            if dist is None or not (self.min_dist < dist < self.max_dist):
+                continue
+            if best_det is None or det['score'] > best_det['score']:
+                best_det, best_dist = det, dist
+
+        if best_det is None:
+            # no hay persona valida -> limpiar
+            if self.stable_n > 0 or self.stable_dist is not None:
+                self.stable_n = 0
+                self.stable_dist = None
+                self.stable_det = None
+                self._publish_marker_clear()
+        else:
+            dist_now = best_dist
+            if self.stable_n == 0 or abs(dist_now - self.stable_dist) > self.person_dist_tol:
+                self.stable_n = 1
+                self.stable_dist = dist_now
+            else:
+                self.stable_n += 1
+            self.stable_det = best_det
+            if self.stable_n >= int(self.person_confirm_frames):
+                cls_idx = int(best_det['class_id'])
+                cls_name = self.class_names[cls_idx] if cls_idx < len(self.class_names) else str(best_det['class_id'])
+                self._publish_marker(cls_name, dist_now)
+                # Guardar en CSV (se resetea en cada ejecucion)
+                x1, y1, x2, y2 = best_det['bbox']
+                u = (x1 + x2) / 2.0
+                v = (y1 + y2) / 2.0
+                fx = self.input_size / (2.0 * np.tan(np.radians(self.hfov) / 2.0))
+                fy = self.input_size / (2.0 * np.tan(np.radians(self.vfov) / 2.0))
+                x_m = float((u - self.input_size / 2.0) * dist_now / fx)
+                y_m = float((v - self.input_size / 2.0) * dist_now / fy)
+                z_m = float(dist_now)
+                self._log_detection_csv(cls_name, best_det.get('score', 0.0), dist_now, x_m, y_m, z_m, self.marker_frame)
+
     # ------------------------------------------------------------- shutdown
     def destroy_node(self):
         try:
             if self.pipeline is not None:
                 self.pipeline.stop()
+        except Exception:
+            pass
+        try:
+            if self._csv_file is not None:
+                self._csv_file.flush()
+                self._csv_file.close()
         except Exception:
             pass
         super().destroy_node()

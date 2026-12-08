@@ -1042,12 +1042,12 @@ CMakeFiles/explore.dir/src/explore.cpp.o: \
  /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__builder.hpp \
  /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.hpp \
  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/m-explore-ros2/explore/include/explore/frontier_search.h \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/explore_status.hpp \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__struct.hpp \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__builder.hpp \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__traits.hpp \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/detail/explore_status__type_support.hpp \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_cpp/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/explore_status.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__struct.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__builder.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__traits.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/detail/explore_status__type_support.hpp \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/explore_lite_msgs/include/explore_lite_msgs/explore_lite_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/bool.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/bool__struct.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/bool__builder.hpp \

@@ -43,7 +43,62 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/frontier_explorer")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/frontier_explorer")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer/environment" TYPE FILE FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer/environment" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer/environment" TYPE FILE FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer/environment" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/path.dsv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/local_setup.bash")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/local_setup.sh")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/local_setup.zsh")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/local_setup.dsv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/package.dsv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_index/share/ament_index/resource_index/packages/frontier_explorer")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer/cmake" TYPE FILE FILES
+    "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_core/frontier_explorerConfig.cmake"
+    "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_core/frontier_explorerConfig-version.cmake"
+    )
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/frontier_explorer" TYPE FILE FILES "/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/frontier_explorer/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)

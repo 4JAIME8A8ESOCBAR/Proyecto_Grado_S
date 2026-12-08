@@ -1,6 +1,0 @@
-gmake[1]: *** [CMakeFiles/Makefile2:265: gtest/CMakeFiles/gtest_main.dir/all] Interrupt
-gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:109: gtest/CMakeFiles/gtest.dir/depend] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:238: gtest/CMakeFiles/gtest.dir/all] Interrupt
-gmake[2]: *** [CMakeFiles/combine_grids.dir/build.make:141: CMakeFiles/combine_grids.dir/depend] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:158: CMakeFiles/combine_grids.dir/all] Interrupt
-gmake: *** [Makefile:146: all] Interrupt

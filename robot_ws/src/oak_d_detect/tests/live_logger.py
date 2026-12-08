@@ -63,8 +63,12 @@ class LiveLogger(Node):
             ])
         else:
             for d in msg.detections:
-                hyp = d.results[0].hypothesis
-                pos = hyp.pose.pose.position
+                # results[0] ES el ObjectHypothesisWithPose:
+                #   .hypothesis.class_id / .score   -> clase y confianza
+                #   .pose.pose.position             -> distancia (z) y x,y
+                res = d.results[0]
+                hyp = res.hypothesis
+                pos = res.pose.pose.position
                 self.writer.writerow([
                     self.frame, f'{t:.3f}', self.label, self.dist_real,
                     hyp.class_id, f'{hyp.score:.3f}', f'{pos.z:.3f}',

@@ -1,0 +1,27 @@
+[1.318s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_d_detect': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_d_detect build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log --install-scripts $base/lib/oak_d_detect --single-version-externally-managed install_data
+[1.725s] running egg_info
+[1.755s] writing ../../build/oak_d_detect/oak_d_detect.egg-info/PKG-INFO
+[1.756s] writing dependency_links to ../../build/oak_d_detect/oak_d_detect.egg-info/dependency_links.txt
+[1.757s] writing entry points to ../../build/oak_d_detect/oak_d_detect.egg-info/entry_points.txt
+[1.757s] writing requirements to ../../build/oak_d_detect/oak_d_detect.egg-info/requires.txt
+[1.758s] writing top-level names to ../../build/oak_d_detect/oak_d_detect.egg-info/top_level.txt
+[1.820s] reading manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'
+[1.820s] adding license file 'LICENSE'
+[1.821s] writing manifest file '../../build/oak_d_detect/oak_d_detect.egg-info/SOURCES.txt'
+[1.821s] running build
+[1.821s] running build_py
+[1.821s] copying oak_d_detect/posture_detector.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect
+[1.822s] running install
+[1.831s] running install_lib
+[1.862s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build/lib/oak_d_detect/posture_detector.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect
+[1.863s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect/posture_detector.py to posture_detector.cpython-312.pyc
+[1.870s] running install_data
+[1.870s] copying launch/oak_d_detect.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/launch
+[1.871s] copying config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/share/oak_d_detect/config
+[1.871s] running install_egg_info
+[1.903s] removing '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect-0.0.1-py3.12.egg-info' (and everything under it)
+[1.903s] Copying ../../build/oak_d_detect/oak_d_detect.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages/oak_d_detect-0.0.1-py3.12.egg-info
+[1.905s] running install_scripts
+[2.110s] Installing posture_detector script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/oak_d_detect
+[2.110s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log'
+[2.205s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/oak_d_detect' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/oak_d_detect/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/oak_d_detect build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/oak_d_detect/install.log --install-scripts $base/lib/oak_d_detect --single-version-externally-managed install_data

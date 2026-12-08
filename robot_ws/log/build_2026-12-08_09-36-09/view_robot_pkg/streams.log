@@ -1,0 +1,49 @@
+[2.708s] Invoking command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/view_robot_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/view_robot_pkg build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log --install-scripts $base/lib/view_robot_pkg --single-version-externally-managed install_data
+[3.434s] running egg_info
+[3.436s] creating ../../build/view_robot_pkg/view_robot_pkg.egg-info
+[3.492s] writing ../../build/view_robot_pkg/view_robot_pkg.egg-info/PKG-INFO
+[3.495s] writing dependency_links to ../../build/view_robot_pkg/view_robot_pkg.egg-info/dependency_links.txt
+[3.496s] writing requirements to ../../build/view_robot_pkg/view_robot_pkg.egg-info/requires.txt
+[3.499s] writing top-level names to ../../build/view_robot_pkg/view_robot_pkg.egg-info/top_level.txt
+[3.501s] writing manifest file '../../build/view_robot_pkg/view_robot_pkg.egg-info/SOURCES.txt'
+[3.591s] reading manifest file '../../build/view_robot_pkg/view_robot_pkg.egg-info/SOURCES.txt'
+[3.593s] writing manifest file '../../build/view_robot_pkg/view_robot_pkg.egg-info/SOURCES.txt'
+[3.606s] running build
+[3.607s] running build_py
+[3.611s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build
+[3.611s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build/lib
+[3.611s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build/lib/view_robot_pkg
+[3.611s] copying view_robot_pkg/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build/lib/view_robot_pkg
+[3.611s] running install
+[3.618s] running install_lib
+[3.650s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg
+[3.650s] copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build/lib/view_robot_pkg/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg
+[3.651s] byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg/__init__.py to __init__.cpython-312.pyc
+[3.651s] running install_data
+[3.651s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/ament_index
+[3.652s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/ament_index/resource_index
+[3.652s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/ament_index/resource_index/packages
+[3.652s] copying resource/view_robot_pkg -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/ament_index/resource_index/packages
+[3.652s] copying package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg
+[3.652s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/launch
+[3.652s] copying launch/view_robot.launch -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/launch
+[3.884s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/urdf
+[3.885s] copying urdf/robot_description.urdf -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/urdf
+[3.885s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/rviz
+[3.885s] copying rviz/default_view.rviz -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/rviz
+[4.152s] creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.153s] copying meshes/left_scatter_wheel_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.293s] copying meshes/lidar_Link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.333s] copying meshes/chasis_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.362s] copying meshes/oak_Link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.460s] copying meshes/left_wheel_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.495s] copying meshes/temp_Link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.503s] copying meshes/IMU_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.518s] copying meshes/hum_Link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.530s] copying meshes/rigth_wheel_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.570s] copying meshes/rigth_scatter_wheel_link.STL -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/share/view_robot_pkg/meshes
+[4.615s] running install_egg_info
+[4.752s] Copying ../../build/view_robot_pkg/view_robot_pkg.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages/view_robot_pkg-0.0.0-py3.12.egg-info
+[4.759s] running install_scripts
+[5.367s] writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log'
+[5.486s] Invoked command in '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/src/view_robot_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/view_robot_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/view_robot_pkg build --build-base /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/build install --record /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/view_robot_pkg/install.log --install-scripts $base/lib/view_robot_pkg --single-version-externally-managed install_data

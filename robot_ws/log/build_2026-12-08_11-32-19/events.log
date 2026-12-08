@@ -1,0 +1,14 @@
+[0.000000] (-) TimerEvent: {}
+[0.000419] (-) JobUnselected: {'identifier': 'detect_people'}
+[0.000623] (-) JobUnselected: {'identifier': 'explore_lite'}
+[0.000684] (-) JobUnselected: {'identifier': 'explore_lite_msgs'}
+[0.000721] (-) JobUnselected: {'identifier': 'frontier_explorer'}
+[0.000752] (-) JobUnselected: {'identifier': 'multirobot_map_merge'}
+[0.000788] (-) JobUnselected: {'identifier': 'oak_d_detect'}
+[0.000862] (-) JobUnselected: {'identifier': 'oak_person_tracker'}
+[0.000933] (-) JobUnselected: {'identifier': 'potential_field_nav'}
+[0.001008] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.001046] (-) JobUnselected: {'identifier': 'scanbot_description'}
+[0.001064] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.001081] (-) JobUnselected: {'identifier': 'view_robot_pkg'}
+[0.001100] (-) EventReactorShutdown: {}

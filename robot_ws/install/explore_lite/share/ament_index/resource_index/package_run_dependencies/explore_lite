@@ -1,1 +1,1 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/explore_lite
+explore_lite_msgs;geometry_msgs;map_msgs;nav2_costmap_2d;nav2_msgs;nav_msgs;rclcpp;std_msgs;tf2;tf2_ros;visualization_msgs;ament_lint_auto;ament_lint_common

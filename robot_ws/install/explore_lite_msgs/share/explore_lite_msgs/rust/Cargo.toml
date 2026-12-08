@@ -1,1 +1,17 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_rs/explore_lite_msgs/rust/Cargo.toml
+[package]
+name = "explore_lite_msgs"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+rosidl_runtime_rs = "0.6"
+serde = { version = "1", optional = true, features = ["derive"] }
+serde-big-array = { version = "0.5.1", optional = true }
+
+# ROS Dependencies
+
+[features]
+serde = ['dep:serde', 'dep:serde-big-array', 'rosidl_runtime_rs/serde']
+
+[package.metadata.ros-env]
+include = true

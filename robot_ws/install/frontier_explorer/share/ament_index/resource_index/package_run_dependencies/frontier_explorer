@@ -1,1 +1,1 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/frontier_explorer
+rclcpp;nav_msgs;geometry_msgs;nav2_msgs;tf2_ros;tf2_geometry_msgs;visualization_msgs;ament_lint_auto;ament_lint_common

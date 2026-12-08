@@ -1,1 +1,2 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/frontier_explorer/ament_cmake_environment_hooks/local_setup.dsv
+source;share/frontier_explorer/environment/ament_prefix_path.sh
+source;share/frontier_explorer/environment/path.sh

@@ -1,1 +1,2 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/explore_lite_msgs
+msg/ExploreStatus.idl
+msg/ExploreStatus.msg

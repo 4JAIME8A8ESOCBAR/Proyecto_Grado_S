@@ -1,0 +1,45 @@
+running egg_info
+creating ../../build/detect_people/detect_people.egg-info
+writing ../../build/detect_people/detect_people.egg-info/PKG-INFO
+writing dependency_links to ../../build/detect_people/detect_people.egg-info/dependency_links.txt
+writing entry points to ../../build/detect_people/detect_people.egg-info/entry_points.txt
+writing requirements to ../../build/detect_people/detect_people.egg-info/requires.txt
+writing top-level names to ../../build/detect_people/detect_people.egg-info/top_level.txt
+writing manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+reading manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+writing manifest file '../../build/detect_people/detect_people.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+copying detect_people/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+copying detect_people/capturador_dataset.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+copying detect_people/filtro_humo.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+copying detect_people/detector_rescate.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people
+running install
+running install_lib
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/__init__.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/capturador_dataset.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/filtro_humo.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+copying /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/build/lib/detect_people/detector_rescate.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people
+byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/capturador_dataset.py to capturador_dataset.cpython-312.pyc
+byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/filtro_humo.py to filtro_humo.cpython-312.pyc
+byte-compiling /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people/detector_rescate.py to detector_rescate.cpython-312.pyc
+running install_data
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+copying resource/detect_people -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/ament_index/resource_index/packages
+copying package.xml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+copying launch/rescate_vision.launch.py -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/launch
+creating /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+copying config/params.yaml -> /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/share/detect_people/config
+running install_egg_info
+Copying ../../build/detect_people/detect_people.egg-info to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/python3.12/site-packages/detect_people-0.0.0-py3.12.egg-info
+running install_scripts
+Installing detector_rescate script to /home/raspandres/Documents/Proyecto_Grado_/robot_ws/install/detect_people/lib/detect_people
+writing list of installed files to '/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/detect_people/install.log'

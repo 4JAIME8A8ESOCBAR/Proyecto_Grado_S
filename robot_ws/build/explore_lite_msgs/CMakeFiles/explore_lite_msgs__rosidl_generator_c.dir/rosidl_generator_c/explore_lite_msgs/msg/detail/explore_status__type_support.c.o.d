@@ -41,7 +41,6 @@ CMakeFiles/explore_lite_msgs__rosidl_generator_c.dir/rosidl_generator_c/explore_
  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
- /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_c/explore_lite_msgs/msg/detail/explore_status__struct.h \
  /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_c/explore_lite_msgs/msg/detail/explore_status__functions.h \
  /usr/include/stdlib.h /usr/include/aarch64-linux-gnu/bits/waitflags.h \
  /usr/include/aarch64-linux-gnu/bits/waitstatus.h \
@@ -70,4 +69,5 @@ CMakeFiles/explore_lite_msgs__rosidl_generator_c.dir/rosidl_generator_c/explore_
  /usr/include/aarch64-linux-gnu/bits/struct_rwlock.h \
  /usr/include/alloca.h /usr/include/aarch64-linux-gnu/bits/stdlib-float.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
- /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+ /home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/explore_lite_msgs/rosidl_generator_c/explore_lite_msgs/msg/detail/explore_status__struct.h

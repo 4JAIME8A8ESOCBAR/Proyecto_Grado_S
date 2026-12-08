@@ -1,1 +1,2 @@
-/home/raspandres/Documents/Proyecto_Grado_/robot_ws/build/scanbot_description/ament_cmake_environment_hooks/local_setup.dsv
+source;share/scanbot_description/environment/ament_prefix_path.sh
+source;share/scanbot_description/environment/path.sh
